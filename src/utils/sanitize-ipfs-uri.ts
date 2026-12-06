@@ -1,4 +1,4 @@
-const IPFS_GATEWAY = "https://gateway.pinata.cloud/ipfs/";
+const IPFS_GATEWAY = "https://gateway.lighthouse.storage/ipfs/";
 
 export function sanitizeIpfsUri(uri: string): string {
   if (!uri) return "";
