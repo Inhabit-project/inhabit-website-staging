@@ -1,4 +1,4 @@
-const IPFS_GATEWAY = "https://ipfs.io/ipfs/";
+const IPFS_GATEWAY = "https://gateway.pinata.cloud/ipfs/";
 
 export function sanitizeIpfsUri(uri: string): string {
   if (!uri) return "";
@@ -13,7 +13,7 @@ export function sanitizeIpfsUri(uri: string): string {
     return `${IPFS_GATEWAY}${uri}`;
   }
 
-  // If it's already using a gateway (Lighthouse, Pinata, etc.), extract CID and use ipfs.io
+  // If it's already using a gateway (Lighthouse, Pinata, etc.), extract CID and use our gateway
   if (uri.includes("/ipfs/")) {
     const cidMatch = uri.match(/\/ipfs\/([a-zA-Z0-9]+)/);
     if (cidMatch) {
