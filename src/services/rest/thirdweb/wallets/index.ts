@@ -84,7 +84,7 @@ function mapWalletNftsResponseToNfts(response: WalletNftsResponse): Nft[] {
     tokenId: nft.token_id,
     name: nft.name,
     description: nft.description,
-    imageUrl: nft.image_url,
+    imageUrl: sanitizeIpfsUri(nft.image_url),
     scanUrl: `${SCAN_URL("nft", nft.contract.address as Address)}/${
       nft.token_id
     }`,
